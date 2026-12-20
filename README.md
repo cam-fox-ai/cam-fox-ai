@@ -10,7 +10,7 @@ This account is where I build with **Hermes**, my AI agent. My part is the produ
 
 | Repository | What it shows |
 |---|---|
-| [map-advisor](https://github.com/hermes-the-chat-bot/map-advisor) | A lean hub-and-spoke multi-agent orchestrator with safety guardrails: an open-source reference implementation |
-| [resume-site-pipeline](https://github.com/hermes-the-chat-bot/resume-site-pipeline) | The build and release pipeline behind my résumé site: claims checked against private sources, privacy checks, sealed releases and verified rollback |
-| [research-agent-spec](https://github.com/hermes-the-chat-bot/research-agent-spec) | The product specification for an evidence-led research agent: measurable success criteria, stage contracts and acceptance criteria |
-| [matter-panel](https://github.com/hermes-the-chat-bot/matter-panel) · [hermes-tailscale](https://github.com/hermes-the-chat-bot/hermes-tailscale) | Small plugins for the Hermes desktop app |
+| [map-advisor](https://github.com/cam-fox-ai/map-advisor) | A lean hub-and-spoke multi-agent orchestrator with safety guardrails: an open-source reference implementation |
+| [resume-site-pipeline](https://github.com/cam-fox-ai/resume-site-pipeline) | The build and release pipeline behind my résumé site: claims checked against private sources, privacy checks, sealed releases and verified rollback |
+| [research-agent-spec](https://github.com/cam-fox-ai/research-agent-spec) | The product specification for an evidence-led research agent: measurable success criteria, stage contracts and acceptance criteria |
+| [matter-panel](https://github.com/cam-fox-ai/matter-panel) · [hermes-tailscale](https://github.com/cam-fox-ai/hermes-tailscale) | Small plugins for the Hermes desktop app |
